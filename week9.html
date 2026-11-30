@@ -1,1 +1,56 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Week 9 · GIR 2026W</title><link rel="stylesheet" href="style.css"></head><body data-week="9"><main class="main"><div class="content"><header class="hero"><h1>Week 9: Textual Ranking</h1><p>TF-IDF and cosine similarity</p></header><h2>Week Content</h2><div class="callout"><strong>To be updated.</strong> Detailed topics, materials, and lab instructions for this week will be published later.</div><footer class="footer"></footer></div></main><script src="script.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="We move from text matching to textual ranking using TF-IDF, shared document/query vectors and cosine similarity, then inspect where frequency-based ranking can fail.">
+  <title>Week 9: Textual Ranking &middot; GIR 2026W</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-week="9">
+  <main class="main">
+    <div class="content">
+      <header class="hero">
+        <h1>Week 9: Textual Ranking</h1>
+        <p>How can matching documents be ranked by text relevance?</p>
+      </header>
+
+      <h2>Week Content</h2>
+      <p>We move from a yes-or-no text match to a relevance score for every document, then sort those scores into a ranked list.</p>
+      <ul>
+        <li>Term frequency, document frequency and inverse document frequency</li>
+        <li>TF-IDF as a weight for how important a term is in one document</li>
+        <li>Document and query vectors in the same vocabulary space</li>
+        <li>Cosine similarity for scoring a query against the document collection</li>
+        <li>Sorting scores into a ranking and inspecting ranking errors</li>
+        <li>Limitations of exact-word matching, including lexical mismatch and negation, with a brief look at semantic representations</li>
+      </ul>
+
+      <h2>Materials</h2>
+      <div>
+        <a class="resource" href="slides/Lecture%209%20-%20Textual%20Ranking%20-%20GIR%20-%202026.pdf">Lecture slides - PDF</a>
+        <a class="resource" href="code/week9/lab9_firstName_lastName_gir_2026.ipynb" download="lab9_firstName_lastName_gir_2026.ipynb">Lab notebook - IPYNB</a>
+        <a class="resource" href="final-project.html">Final project details</a>
+      </div>
+
+      <h2>Lab</h2>
+      <p><strong>Part A - Guided:</strong> rebuild the six-document <em>castles near Vienna</em> example from the lecture. The notebook takes you through TF, DF, simplified IDF, TF-IDF, the document matrix, query transformation, cosine scores and the final ranking in small code blocks.</p>
+      <p><strong>Part B - Independent:</strong> apply the same workflow to the 5,000 Seattle review texts used in Week 7. Start with the fixed query <code>quiet apartment</code>, change the query once, compare the ranking, and inspect one imperfect result. Each task tells you which Guided section you can use as a reference.</p>
+      <p><strong>Part C - Interpretation:</strong> answer three short questions using your own Part B results: why the top results ranked highly, what changed when the query changed, and one limitation visible in the ranking.</p>
+      <p>Both datasets are included in the notebook. No separate data file is required.</p>
+
+      <h2>Final Project Reminder</h2>
+      <p>The final project presentations take place in <strong>Week 11</strong>. Plan for about <strong>15 minutes per group</strong>: around <strong>12 minutes for the presentation</strong> and <strong>3 minutes for Q&amp;A</strong>. Every group member must speak during the presentation. See the <a href="final-project.html">final project page</a> for the full project requirements.</p>
+
+      <h2>Lab Checkpoint</h2>
+      <div class="callout">
+        <strong>Submit your Week 9 notebook to Moodle.</strong>
+        <p>Keep the Guided Part A outputs, your completed Part B code and results, and the three Part C answers. Before submitting, restart the kernel and run the completed required sections from top to bottom. Save the notebook with its visible outputs and submit it by the deadline posted on Moodle.</p>
+      </div>
+
+      <footer class="footer">Geographic Information Retrieval &middot; University of Vienna &middot; 2026W</footer>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
