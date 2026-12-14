@@ -1,1 +1,56 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Week 10 · GIR 2026W</title><link rel="stylesheet" href="style.css"></head><body data-week="10"><main class="main"><div class="content"><header class="hero"><h1>Week 10: Spatial &amp; Hybrid Ranking</h1><p>Combining text and space</p></header><h2>Week Content</h2><div class="callout"><strong>To be updated.</strong> Detailed topics, materials, and lab instructions for this week will be published later.</div><footer class="footer"></footer></div></main><script src="script.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="We combine textual and spatial relevance, use distance decay and weighted hybrid scores, test alpha and lambda sensitivity, and extend the same framework from distance to polygon overlap.">
+  <title>Week 10: Spatial &amp; Hybrid Ranking &middot; GIR 2026W</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-week="10">
+  <main class="main">
+    <div class="content">
+      <header class="hero">
+        <h1>Week 10: Spatial &amp; Hybrid Ranking</h1>
+        <p>How should text and space jointly determine ranking?</p>
+      </header>
+
+      <h2>Week Content</h2>
+      <p>We extend last week&rsquo;s textual ranking by adding spatial relevance, then combine the two signals into one hybrid ranking.</p>
+      <ul>
+        <li>From distance to a spatial relevance score using exponential decay</li>
+        <li>Combining text and spatial scores with the weight &alpha;</li>
+        <li>How &alpha; changes the balance between text and space</li>
+        <li>How &lambda; changes the distance scale and the final ranking</li>
+        <li>Choosing distance measures for different tasks</li>
+        <li>Using other spatial relations, including polygon overlap, in the same hybrid framework</li>
+      </ul>
+
+      <h2>Materials</h2>
+      <div>
+        <a class="resource" href="slides/Lecture%2010%20-%20Spatial%20and%20Hybrid%20Ranking%20-%20GIR%20-%202026.pdf">Lecture slides - PDF</a>
+        <a class="resource" href="code/week10/lab10_firstName_lastName_gir_2026.ipynb" download="lab10_firstName_lastName_gir_2026.ipynb">Lab notebook - IPYNB</a>
+        <a class="resource" href="final-project.html">Final project details</a>
+      </div>
+
+      <h2>Lab</h2>
+      <p><strong>Part A - Guided:</strong> reproduce the two lecture examples. First combine text relevance with distance for the six caf&eacute;s, then repeat the same hybrid-ranking idea using polygon overlap for the three parks.</p>
+      <p><strong>Part B - Independent:</strong> work with a supplied GeoDataFrame of 20 study places for the query <code>quiet study place with wifi near me</code>. Calculate text, distance, spatial and final scores, then compare rankings under different values of &alpha; and &lambda;. Finish with a 3 &times; 3 table showing the rank-1 result for different parameter combinations.</p>
+      <p><strong>Part C - Interpretation:</strong> explain what changes when &alpha; changes, what changes when &lambda; changes, and how you would choose the two parameters for a real task.</p>
+      <p>All practice data are included directly in the notebook. No separate data file is required.</p>
+
+      <h2>Final Project Reminder</h2>
+      <p>This is our final lecture. The next class is the <strong>final project presentation</strong>. See the <a href="final-project.html">final project page</a> for the presentation and submission requirements.</p>
+
+      <h2>Lab Checkpoint</h2>
+      <div class="callout">
+        <strong>Submit your Week 10 notebook to Moodle.</strong>
+        <p>Keep the Guided Part A outputs, your completed Part B code and ranking outputs, the &alpha; and &lambda; summaries, the 3 &times; 3 winner table, and the three short Part C answers. Before submitting, restart the kernel and run the completed required sections from top to bottom. Save the notebook with its outputs visible and submit it by the deadline posted on Moodle.</p>
+      </div>
+
+      <footer class="footer">Geographic Information Retrieval &middot; University of Vienna &middot; 2026W</footer>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
